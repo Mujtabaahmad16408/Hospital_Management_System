@@ -1,0 +1,9 @@
+{
+  "name": "carebridge-hospital-management-system",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "boost-beast",
+    "openssl",
+    "sqlite3"
+  ]
+}
