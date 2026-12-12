@@ -6,7 +6,7 @@ Academic semester project: a browser-based hospital management system with a C++
 
 ## Current features
 
-- Patient registration and login, plus seeded doctor and administrator demo accounts.
+- Patient self-registration and login; doctor and administrator demo accounts are seeded, and administrators can create additional doctor profiles.
 - Passwords stored as salted PBKDF2-HMAC-SHA256 hashes; in-memory bearer sessions with logout.
 - Hospital and doctor directory with specialty, city, consultation fees, availability and average ratings.
 - Administrator workflows to add hospitals and doctor profiles.
@@ -23,7 +23,7 @@ Academic semester project: a browser-based hospital management system with a C++
 - Boost 1.70+ headers (Boost.Asio/Beast)
 - OpenSSL development package
 
-On Windows, the included `vcpkg.json` lists the required libraries. Install vcpkg, then configure CMake with its toolchain file (see the Windows setup below).
+On Windows, the included `vcpkg.json` lists the required libraries. Install vcpkg, then configure CMake with its toolchain file.
 
 ## Build and run (CMake)
 
@@ -43,7 +43,7 @@ cmake --build build --config Release
 .\build\Release\hms.exe
 ```
 
-Run the executable from the project root so it can find `public/`. On Linux/macOS, run `./build/hms` from the project root after building.
+Run the executable from the project root so it can find `public/`. On Linux/macOS, run `./build/hms` from the project root after building. The C++ entry point is `src/main.cpp`; it includes the ordered backend implementation fragments in `src/main_part1.inc` through `src/main_part4.inc`.
 
 Then open http://localhost:8080. To use another port, pass it as the first argument, e.g. `hms 8090`. The server binds to `127.0.0.1` only; it is not exposed to your local network.
 
