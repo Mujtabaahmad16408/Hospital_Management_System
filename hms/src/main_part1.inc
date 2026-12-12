@@ -15,6 +15,10 @@
 #include <iomanip>
 #include <ctime>
 #include <algorithm>
+#include <thread>
+#include <cstdio>
+#include <cctype>
+#include <utility>
 
 namespace beast = boost::beast;
 namespace http = beast::http;
